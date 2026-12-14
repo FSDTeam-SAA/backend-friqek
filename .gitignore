@@ -1,4 +1,8 @@
 node_modules/
 public/temp/*
 !public/temp/.gitkeep
-config.bat
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
